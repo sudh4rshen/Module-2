@@ -29,4 +29,4 @@ print("modulo is", result(a, b))
 
 
 ## Result
-Thus, the program to implement a Modulo Calculator using Functions in Python was executed successfully.
+Thus, the program to implement a Modulo Calculator using Functions in Python was executed successfully..
